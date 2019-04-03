@@ -2,7 +2,7 @@ Welcome to the ScoutApp wiki!
 
 These are the different forms
 
-# **Record Keeping:** 
+# Record Keeping:
 This is the first Page, it keeps track of the event, team, and the match number they are on currently, as well as the color alliance.
 
 # **Preload: **
